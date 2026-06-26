@@ -1,0 +1,47 @@
+{
+  "name": "physics-toast",
+  "version": "1.0.0",
+  "description": "Zero-dependency spring-physics Dynamic Island toast library",
+  "author": "J0S3HDZ",
+  "license": "MIT",
+  "homepage": "https://github.com/J0S3HDZ/physics-toast",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/J0S3HDZ/physics-toast.git"
+  },
+  "bugs": {
+    "url": "https://github.com/J0S3HDZ/physics-toast/issues"
+  },
+  "keywords": [
+    "toast",
+    "notification",
+    "spring",
+    "physics",
+    "dynamic-island",
+    "zero-dependency",
+    "vanilla-js"
+  ],
+  "main": "dist/physics-toast.umd.js",
+  "module": "dist/physics-toast.esm.js",
+  "types": "dist/physics-toast.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/physics-toast.esm.js",
+      "require": "./dist/physics-toast.umd.js",
+      "types": "./dist/physics-toast.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.0",
+    "typescript": "^6.0.3"
+  }
+}
